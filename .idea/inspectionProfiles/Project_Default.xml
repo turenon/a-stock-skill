@@ -1,0 +1,181 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="JSHint" enabled="true" level="ERROR" enabled_by_default="true" />
+    <inspection_tool class="PyCompatibilityInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ourVersions">
+        <value>
+          <list size="2">
+            <item index="0" class="java.lang.String" itemvalue="2.7" />
+            <item index="1" class="java.lang.String" itemvalue="3.6" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyDefaultArgumentInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="135">
+            <item index="0" class="java.lang.String" itemvalue="MarkupSafe" />
+            <item index="1" class="java.lang.String" itemvalue="mysqlclient" />
+            <item index="2" class="java.lang.String" itemvalue="PyJWT" />
+            <item index="3" class="java.lang.String" itemvalue="requests" />
+            <item index="4" class="java.lang.String" itemvalue="redis" />
+            <item index="5" class="java.lang.String" itemvalue="eventlet" />
+            <item index="6" class="java.lang.String" itemvalue="mongoengine" />
+            <item index="7" class="java.lang.String" itemvalue="celery" />
+            <item index="8" class="java.lang.String" itemvalue="python-json-logger" />
+            <item index="9" class="java.lang.String" itemvalue="elasticsearch" />
+            <item index="10" class="java.lang.String" itemvalue="sentry-sdk" />
+            <item index="11" class="java.lang.String" itemvalue="Pygments" />
+            <item index="12" class="java.lang.String" itemvalue="djangorestframework" />
+            <item index="13" class="java.lang.String" itemvalue="django-cors-headers" />
+            <item index="14" class="java.lang.String" itemvalue="django-celery-beat" />
+            <item index="15" class="java.lang.String" itemvalue="six" />
+            <item index="16" class="java.lang.String" itemvalue="pymongo" />
+            <item index="17" class="java.lang.String" itemvalue="django-celery-results" />
+            <item index="18" class="java.lang.String" itemvalue="pyCryptodome" />
+            <item index="19" class="java.lang.String" itemvalue="bk-iam" />
+            <item index="20" class="java.lang.String" itemvalue="cryptography" />
+            <item index="21" class="java.lang.String" itemvalue="whitenoise" />
+            <item index="22" class="java.lang.String" itemvalue="gunicorn" />
+            <item index="23" class="java.lang.String" itemvalue="dictdiffer" />
+            <item index="24" class="java.lang.String" itemvalue="IPy" />
+            <item index="25" class="java.lang.String" itemvalue="django-filter" />
+            <item index="26" class="java.lang.String" itemvalue="Django" />
+            <item index="27" class="java.lang.String" itemvalue="elasticsearch-dsl" />
+            <item index="28" class="java.lang.String" itemvalue="Mako" />
+            <item index="29" class="java.lang.String" itemvalue="dataclasses" />
+            <item index="30" class="java.lang.String" itemvalue="traitlets" />
+            <item index="31" class="java.lang.String" itemvalue="ipaddress" />
+            <item index="32" class="java.lang.String" itemvalue="decorator" />
+            <item index="33" class="java.lang.String" itemvalue="ptyprocess" />
+            <item index="34" class="java.lang.String" itemvalue="pickleshare" />
+            <item index="35" class="java.lang.String" itemvalue="python-dateutil" />
+            <item index="36" class="java.lang.String" itemvalue="wcwidth" />
+            <item index="37" class="java.lang.String" itemvalue="kombu" />
+            <item index="38" class="java.lang.String" itemvalue="simplegeneric" />
+            <item index="39" class="java.lang.String" itemvalue="websocket-client" />
+            <item index="40" class="java.lang.String" itemvalue="ndsmp-toolkit" />
+            <item index="41" class="java.lang.String" itemvalue="certifi" />
+            <item index="42" class="java.lang.String" itemvalue="oauthlib" />
+            <item index="43" class="java.lang.String" itemvalue="anyjson" />
+            <item index="44" class="java.lang.String" itemvalue="prompt-toolkit" />
+            <item index="45" class="java.lang.String" itemvalue="urllib3" />
+            <item index="46" class="java.lang.String" itemvalue="vine" />
+            <item index="47" class="java.lang.String" itemvalue="billiard" />
+            <item index="48" class="java.lang.String" itemvalue="django-oauth-toolkit" />
+            <item index="49" class="java.lang.String" itemvalue="parso" />
+            <item index="50" class="java.lang.String" itemvalue="amqp" />
+            <item index="51" class="java.lang.String" itemvalue="celery-with-redis" />
+            <item index="52" class="java.lang.String" itemvalue="ipython" />
+            <item index="53" class="java.lang.String" itemvalue="uWSGI" />
+            <item index="54" class="java.lang.String" itemvalue="pexpect" />
+            <item index="55" class="java.lang.String" itemvalue="chardet" />
+            <item index="56" class="java.lang.String" itemvalue="jedi" />
+            <item index="57" class="java.lang.String" itemvalue="django-redis-sessions" />
+            <item index="58" class="java.lang.String" itemvalue="PyMySQL" />
+            <item index="59" class="java.lang.String" itemvalue="pytz" />
+            <item index="60" class="java.lang.String" itemvalue="idna" />
+            <item index="61" class="java.lang.String" itemvalue="elastic-transport" />
+            <item index="62" class="java.lang.String" itemvalue="paramiko" />
+            <item index="63" class="java.lang.String" itemvalue="python-ldap" />
+            <item index="64" class="java.lang.String" itemvalue="confluent-kafka-python" />
+            <item index="65" class="java.lang.String" itemvalue="PyYAML" />
+            <item index="66" class="java.lang.String" itemvalue="prometheus-client" />
+            <item index="67" class="java.lang.String" itemvalue="alibabacloud_ddoscoo20200101" />
+            <item index="68" class="java.lang.String" itemvalue="pygments-promql" />
+            <item index="69" class="java.lang.String" itemvalue="kafka-python" />
+            <item index="70" class="java.lang.String" itemvalue="gevent" />
+            <item index="71" class="java.lang.String" itemvalue="pycrypto" />
+            <item index="72" class="java.lang.String" itemvalue="pyotp" />
+            <item index="73" class="java.lang.String" itemvalue="django-environ" />
+            <item index="74" class="java.lang.String" itemvalue="xlwt" />
+            <item index="75" class="java.lang.String" itemvalue="dj-static" />
+            <item index="76" class="java.lang.String" itemvalue="pyDes" />
+            <item index="77" class="java.lang.String" itemvalue="django_oauth_toolkit" />
+            <item index="78" class="java.lang.String" itemvalue="django-prometheus" />
+            <item index="79" class="java.lang.String" itemvalue="django" />
+            <item index="80" class="java.lang.String" itemvalue="pymysql" />
+            <item index="81" class="java.lang.String" itemvalue="django-decorator-include" />
+            <item index="82" class="java.lang.String" itemvalue="django-braces" />
+            <item index="83" class="java.lang.String" itemvalue="cachetools" />
+            <item index="84" class="java.lang.String" itemvalue="xlrd" />
+            <item index="85" class="java.lang.String" itemvalue="jinja2" />
+            <item index="86" class="java.lang.String" itemvalue="pandas" />
+            <item index="87" class="java.lang.String" itemvalue="boto3" />
+            <item index="88" class="java.lang.String" itemvalue="greenlet" />
+            <item index="89" class="java.lang.String" itemvalue="confluent-kafka" />
+            <item index="90" class="java.lang.String" itemvalue="blueapps" />
+            <item index="91" class="java.lang.String" itemvalue="minio" />
+            <item index="92" class="java.lang.String" itemvalue="django_filter" />
+            <item index="93" class="java.lang.String" itemvalue="service-identity" />
+            <item index="94" class="java.lang.String" itemvalue="tzlocal" />
+            <item index="95" class="java.lang.String" itemvalue="twisted" />
+            <item index="96" class="java.lang.String" itemvalue="cffi" />
+            <item index="97" class="java.lang.String" itemvalue="tzdata" />
+            <item index="98" class="java.lang.String" itemvalue="pyasn1" />
+            <item index="99" class="java.lang.String" itemvalue="loguru" />
+            <item index="100" class="java.lang.String" itemvalue="pyopenssl" />
+            <item index="101" class="java.lang.String" itemvalue="attrs" />
+            <item index="102" class="java.lang.String" itemvalue="pyasn1-modules" />
+            <item index="103" class="java.lang.String" itemvalue="autobahn" />
+            <item index="104" class="java.lang.String" itemvalue="daphne" />
+            <item index="105" class="java.lang.String" itemvalue="paho-mqtt" />
+            <item index="106" class="java.lang.String" itemvalue="Jinja2" />
+            <item index="107" class="java.lang.String" itemvalue="concurrent_log_handler" />
+            <item index="108" class="java.lang.String" itemvalue="passlib" />
+            <item index="109" class="java.lang.String" itemvalue="bcrypt" />
+            <item index="110" class="java.lang.String" itemvalue="hvac" />
+            <item index="111" class="java.lang.String" itemvalue="elasticsearch_dsl" />
+            <item index="112" class="java.lang.String" itemvalue="Ipy" />
+            <item index="113" class="java.lang.String" itemvalue="streamlit" />
+            <item index="114" class="java.lang.String" itemvalue="tencentcloud-sdk-python-cam" />
+            <item index="115" class="java.lang.String" itemvalue="ksc-sdk-python" />
+            <item index="116" class="java.lang.String" itemvalue="alibabacloud-ims20190815" />
+            <item index="117" class="java.lang.String" itemvalue="alibabacloud_alb20200616" />
+            <item index="118" class="java.lang.String" itemvalue="qcloudapi-sdk-python" />
+            <item index="119" class="java.lang.String" itemvalue="tencentcloud-sdk-python-vpc" />
+            <item index="120" class="java.lang.String" itemvalue="alibabacloud_ram20150501" />
+            <item index="121" class="java.lang.String" itemvalue="alibabacloud_rds20140815" />
+            <item index="122" class="java.lang.String" itemvalue="alibabacloud_resourcemanager20200331" />
+            <item index="123" class="java.lang.String" itemvalue="alibabacloud_dds20151201" />
+            <item index="124" class="java.lang.String" itemvalue="alibabacloud_ecs20140526" />
+            <item index="125" class="java.lang.String" itemvalue="alibabacloud_pvtz20180101" />
+            <item index="126" class="java.lang.String" itemvalue="alibabacloud-cbn20170912" />
+            <item index="127" class="java.lang.String" itemvalue="alibabacloud-ga20191120" />
+            <item index="128" class="java.lang.String" itemvalue="alibabacloud_quotas20200510" />
+            <item index="129" class="java.lang.String" itemvalue="alibabacloud_slb20140515" />
+            <item index="130" class="java.lang.String" itemvalue="tencentcloud-sdk-python" />
+            <item index="131" class="java.lang.String" itemvalue="alibabacloud_r_kvstore20150101" />
+            <item index="132" class="java.lang.String" itemvalue="tencentcloud-sdk-python-privatedns" />
+            <item index="133" class="java.lang.String" itemvalue="kingsoftcloud-sdk-python" />
+            <item index="134" class="java.lang.String" itemvalue="uwsgi" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPandasSeriesToListInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPep8Inspection" enabled="false" level="WEAK WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPep8NamingInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="N806" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyTestParametrizedInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="bool.*" />
+          <option value="str.*" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="SqlDialectInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="SqlNoDataSourceInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>
